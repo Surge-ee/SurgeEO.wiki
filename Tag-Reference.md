@@ -59,7 +59,7 @@ Sample Output:
 
 ###Robots
 
-    {exp:seo:privacy}
+    {exp:seo:robots}
 
 Sample Output:
 
