@@ -26,7 +26,7 @@ Here we have a basic `header template` which we can use in other templates. It c
 <body>
 	<div class="container">
 		<div class="row">
-			{exp:channel:entries channel="some_channel"}
+			{exp:channel:entries channel="some_channel" limit="1"}
 			<article>
 				<h2>{title}</h2>
 				{content}
