@@ -32,4 +32,4 @@ Here you have a template who's purpose is to show a blog post, or an article, or
 </body>
 ```
 
-Note that we are using the {segment_3} variable for the url_title parameter of our 
+Note that we are using the {segment_3} variable for the `url_title` parameter of our add-on tags. This tells SurgeEO to look at the third URL segment to find the URL Title corresponding to our SEO'ed entry.
