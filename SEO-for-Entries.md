@@ -35,7 +35,7 @@ Here you have a template who's purpose is to show a blog post, article, or any s
 Note that we are using the {segment_3} variable for the `url_title` parameter of our [add-on tags](/Surgeapps/Surge-E-O/wiki/Tag-Reference). This tells SurgeEO to look at the third URL segment to find the URL Title corresponding to our SEO'ed entry.
 
 ###2. By Entry ID
-You can also grab the SEO data by the entries database ID. This is useful in cases where Entry ID is more appropriate or necessary vs the URL Title - For instance, when the URL Title is not present in the URL for that entry, or perhaps when using the Query module.
+You can also grab the SEO data by the entries database ID. This is useful in cases where Entry ID is more appropriate or necessary versus the URL Title - For instance, when the URL Title is not present in the URL for that entry, or perhaps when using the Query module.
 
 This example shows us wrapping the header embed **inside** of our channel entries loop (Only good for Single Entry pages!). This is so we have the `entry_id` variable available to us. We recommend enforcing this by adding a limit parameter to your entries loop.
 
