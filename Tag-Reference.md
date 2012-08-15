@@ -39,7 +39,7 @@ Sample Output:
 
 ***
 
-###Descriptions
+###Description
 
     {exp:seo:description [entry_id="{entry_id}"]}
 
@@ -53,31 +53,38 @@ Sample Output:
 
 ###Title
 
-    {exp:seo:page_title []}
+    {exp:seo:page_title 
+        [prepend="override prepend"] 
+        [append="override append"] 
+        [fallback="override fallback title text"]
+    }
 
 Sample Output:
 
-    My Page Title
+    An Article - MySite.com
 
-***
-
-###Description
-
-    {exp:seo:page_description []}
-
-Sample Output:
-
-    My Page Title
+Note that use of prepend / append parameters will **override** the global append / prepend options.  
+If defined, fallback text will be used in the case that a title is not defined for a matched page.
 
 ***
 
 ###Keywords
 
-    {exp:seo:page_keywords []}
+    {exp:seo:page_keywords [fallback="override fallback keyword text"]}
 
 Sample Output:
 
     these,are,my,keywords
+
+***
+
+###Description
+
+    {exp:seo:page_description [fallback="override fallback description text"]}
+
+Sample Output:
+
+    This is my short description that will show up in the SERPS
 
 ***
 
