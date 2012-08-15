@@ -58,3 +58,5 @@ This example shows us wrapping the header embed **inside** of our channel entrie
 </body>
 {/exp:channel:entries}
 ```
+
+**More examples can be found on our [use-cases](/Surgeapps/Surge-E-O/wiki/Usage-Examples) page.**
