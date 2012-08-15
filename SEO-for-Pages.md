@@ -22,7 +22,7 @@ This example shows data for your home page:
 
 ##Retrieving Data
 
-Getting data into your templates is very similar to using the [entry add-on tags](/Surgeapps/Surge-E-O/wiki/SEO-for-Entries). Instead of defining a [URL segment](http://expressionengine.com/user_guide/templates/globals/url_segments.html) to match, we are letting the tag figure it outs on its own. Good luck, little buddy!
+Getting data into your templates is very similar to using the [entry add-on tags](/Surgeapps/Surge-E-O/wiki/SEO-for-Entries). Instead of defining a [URL segment](http://expressionengine.com/user_guide/templates/globals/url_segments.html) to match, we are letting the tag figure it outs on its own.
 
 This will match the current page URL with the URL entered in the Pages Options sections as explained above. If a match is found, the SEO data will be populated. If a match is not found, it will fallback to the defined defaults from the [Global Options](/Surgeapps/Surge-E-O/wiki/Configuration).
 
