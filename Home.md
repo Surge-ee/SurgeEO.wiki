@@ -11,3 +11,4 @@ This add-on solves this sticky issue by allowing you to define **pages**. Here y
 * [Tag Reference](/Surgeapps/Surge-E-O/wiki/Tag-Reference)
 * [SEO for Entries](/Surgeapps/Surge-E-O/wiki/SEO-for-Entries)
 * [SEO for Pages](/Surgeapps/Surge-E-O/wiki/SEO-for-Pages)
+* [FAQ](/Surgeapps/Surge-E-O/wiki/FAQ)
