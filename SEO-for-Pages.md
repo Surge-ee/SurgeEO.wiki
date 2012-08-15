@@ -1,1 +1,1 @@
-Using SEO for template or aggregate-pages, where not entry id is specific to that page. (The Magic of this plugin)
+Using SEO for template or aggregate-pages, where there is no Entry ID specific to that page. (The Magic of this plugin)
