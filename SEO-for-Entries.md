@@ -10,7 +10,7 @@ There, that was easy.
 How do you get this wonderful, top of the SERPs SEO data into your templates? Here are two basic ways.
 
 ###1. By URL Title (Recommended)
-Here you have a template who's purpose is to show a blog post, article, or any single entry. We know that the URL Title of the entry is always in the [third segment](http://expressionengine.com/user_guide/templates/globals/url_segments.html).
+Here you have a template who's purpose is to show a blog post, article, or any single entry. In this example, we pretend to know that the URL Title of the entry is always in the [third segment](http://expressionengine.com/user_guide/templates/globals/url_segments.html).
 
 ```html
 {embed="site/_header" 
