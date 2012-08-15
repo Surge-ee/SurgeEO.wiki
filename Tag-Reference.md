@@ -70,7 +70,7 @@ If defined, fallback text will be used in the case that a title is not defined f
 
 ###Keywords
 
-    {exp:seo:page_keywords [fallback="override fallback keyword text"]}
+    {exp:seo:page_keywords}
 
 Sample Output:
 
@@ -80,7 +80,7 @@ Sample Output:
 
 ###Description
 
-    {exp:seo:page_description [fallback="override fallback description text"]}
+    {exp:seo:page_description}
 
 Sample Output:
 
