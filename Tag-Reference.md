@@ -9,6 +9,8 @@ There are available tags. Note that any parameters surrounded by square brackets
 
 ***
 
+## Basic Tags
+
 ###Title
 
     {exp:seo:title 
@@ -47,6 +49,39 @@ Sample Output:
 
 ***
 
+## Page Tags
+
+###Title
+
+    {exp:seo:page_title []}
+
+Sample Output:
+
+    My Page Title
+
+***
+
+###Description
+
+    {exp:seo:page_description []}
+
+Sample Output:
+
+    My Page Title
+
+***
+
+###Keywords
+
+    {exp:seo:page_keywords []}
+
+Sample Output:
+
+    these,are,my,keywords
+
+***
+
+## Other Tags
 ###Canonical Links
 
     {exp:seo:cononical url="{title_permlink='some/template'}"}
