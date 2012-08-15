@@ -1,0 +1,1 @@
+SEO for entries (Using the SEO tab)
