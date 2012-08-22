@@ -19,9 +19,9 @@ Here we have a basic `header template` which we can use in other templates. It c
 **Example Generic Template site/template.html - Using URL Segments**
 ```html
 {embed="site/_header" 
-	title="{exp:seo:title url_title='{segment_3}'}" 
-	keywords="{exp:seo:keywords url_title='{segment_3}'}" 
-	description="{exp:seo:description url_title='{segment_3}'}"
+	title="{exp:surgeeo:title url_title='{segment_3}'}" 
+	keywords="{exp:surgeeo:keywords url_title='{segment_3}'}" 
+	description="{exp:surgeeo:description url_title='{segment_3}'}"
 }
 <body>
 	<div class="container">
@@ -45,9 +45,9 @@ This method uses the URL Segment to get the articles URL Title. You must defined
 You  might be using Pages if you are listing multiple entries on a page, or don't have a URL Title available to you.
 ```html
 {embed="site/_header" 
-	title="{exp:seo:page_title}" 
-	keywords="{exp:seo:page_keywords}" 
-	description="{exp:seo:page_description}"
+	title="{exp:surgeeo:page_title}" 
+	keywords="{exp:surgeeo:page_keywords}" 
+	description="{exp:surgeeo:page_description}"
 }
 <body>
 	<div class="container">
