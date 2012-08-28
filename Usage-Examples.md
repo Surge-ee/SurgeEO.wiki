@@ -38,11 +38,11 @@ Here we have a basic `header template` which we can use in other templates. It c
 ```
 The first line of this template includes our header embed. We are then passing it the three embed variables (title, keywords, description). These will pass values so the {embed:title}, {embed:keywords} & {embed:description} variables work inside of `site.group/_header.html`. 
 
-This method uses the URL Segment to get the articles URL Title. You must defined which segment the URL title will be in.
+This method uses the URL Segment to get the articles URL Title. You must define which segment the URL title will be in.
 
-**What if you are using [Pages](/Surgeapps/Surge-E-O/wiki/SEO-for-Pages)?**
+**If you are using SurgeEO's awesome [Pages](/Surge-ee/Surge-E-O/wiki/SEO-for-Pages) functionality**
 
-You  might be using Pages if you are listing multiple entries on a page, or don't have a URL Title available to you.
+You might be using SurgeEO's Pages if you are listing multiple entries on a page, or don't have a URL Title available to you.
 ```html
 {embed="site/_header" 
 	title="{exp:surgeeo:page_title}" 
