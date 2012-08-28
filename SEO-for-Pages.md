@@ -10,7 +10,7 @@ This is especially useful for pages which list multiple entries, or pages which 
 
 ##Get Started
 From the SurgeEO Options page, head over to the Pages section. You'll see a listing of pages which currently exist, or a message saying there are no pages created yet. Either way, you can go ahead and create new pages.
-![Pages Settings](https://raw.github.com/Surgeapps/Surge-E-O/master/img/pages_closed.jpg)
+![Pages Settings](https://raw.github.com/Surge-ee/Surge-E-O/master/img/pages_closed.jpg)
 
 ##Add Your Data
 From here you can edit pages already entered or create new pages. The fields are fill out are:
@@ -18,13 +18,13 @@ From here you can edit pages already entered or create new pages. The fields are
 * **Title, Keyword, Description:** Enter in your SEO data for that page as you would for an entry or page!
 
 This example shows data for your home page:
-![Pages Settings](https://raw.github.com/Surgeapps/Surge-E-O/master/img/pages_open.jpg)
+![Pages Settings](https://raw.github.com/Surge-ee/Surge-E-O/master/img/pages_open.jpg)
 
 ##Retrieving Data
 
-Getting data into your templates is very similar to using the [entry add-on tags](/Surgeapps/Surge-E-O/wiki/SEO-for-Entries). Instead of defining a [URL segment](http://expressionengine.com/user_guide/templates/globals/url_segments.html) to match, we are letting the tag figure it outs on its own.
+Getting data into your templates is very similar to using the [entry add-on tags](/Surge-ee/Surge-E-O/wiki/SEO-for-Entries). Instead of defining a [URL segment](http://expressionengine.com/user_guide/templates/globals/url_segments.html) to match, we are letting the tag figure it outs on its own.
 
-This will match the current page URL with the URL entered in the Pages Options sections as explained above. If a match is found, the SEO data will be populated. If a match is not found, it will fallback to the defined defaults from the [Global Options](/Surgeapps/Surge-E-O/wiki/Configuration).
+This will match the current page URL with the URL entered in the Pages Options sections as explained above. If a match is found, the SEO data will be populated. If a match is not found, it will fallback to the defined defaults from the [Global Options](/Surge-ee/Surge-E-O/wiki/Configuration).
 
 ```html
 {embed="site/_header" 
