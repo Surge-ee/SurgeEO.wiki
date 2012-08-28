@@ -18,6 +18,7 @@ There are available tags. Note that any parameters surrounded by square brackets
         [prepend="override prepend"] 
         [append="override append"] 
         [fallback="override fallback title text"]
+        [url_title="url segment"]
     }
 
 Sample Output:
@@ -31,7 +32,10 @@ text will fallback to the title of the entry first, then to the default title te
 
 ###Keywords
 
-    {exp:seo:keywords [entry_id="{entry_id}"]}
+    {exp:seo:keywords 
+        [entry_id="{entry_id}"]
+        [url_title="url segment"]
+    }
 
 Sample Output:
 
@@ -41,7 +45,10 @@ Sample Output:
 
 ###Description
 
-    {exp:seo:description [entry_id="{entry_id}"]}
+    {exp:seo:description 
+        [entry_id="{entry_id}"]
+        [url_title="url segment"]
+    }
 
 Sample Output:
 
@@ -57,6 +64,7 @@ Sample Output:
         [prepend="override prepend"] 
         [append="override append"] 
         [fallback="override fallback title text"]
+        [url_title="url segment"]
     }
 
 Sample Output:
@@ -70,7 +78,7 @@ If defined, fallback text will be used in the case that a title is not defined f
 
 ###Keywords
 
-    {exp:seo:page_keywords}
+    {exp:seo:page_keywords [url_title="url segment"]}
 
 Sample Output:
 
@@ -80,7 +88,7 @@ Sample Output:
 
 ###Description
 
-    {exp:seo:page_description}
+    {exp:seo:page_description [url_title="url segment"]}
 
 Sample Output:
 
