@@ -64,7 +64,6 @@ Sample Output:
         [prepend="override prepend"] 
         [append="override append"] 
         [fallback="override fallback title text"]
-        [url_title="url segment"]
     }
 
 Sample Output:
@@ -78,7 +77,7 @@ If defined, fallback text will be used in the case that a title is not defined f
 
 ###Keywords
 
-    {exp:seo:page_keywords [url_title="url segment"]}
+    {exp:seo:page_keywords}
 
 Sample Output:
 
@@ -88,7 +87,7 @@ Sample Output:
 
 ###Description
 
-    {exp:seo:page_description [url_title="url segment"]}
+    {exp:seo:page_description}
 
 Sample Output:
 
