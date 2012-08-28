@@ -12,3 +12,4 @@ This add-on solves this sticky issue by allowing you to define **pages**. Here y
 * [SEO for Entries](/Surge-ee/Surge-E-O/wiki/SEO-for-Entries)
 * [SEO for Pages](/Surge-ee/Surge-E-O/wiki/SEO-for-Pages)
 * [FAQ](/Surge-ee/Surge-E-O/wiki/FAQ)
+* [Usage Examples](/Surge-ee/Surge-E-O/wiki/Usage-Examples)
