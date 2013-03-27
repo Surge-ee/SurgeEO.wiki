@@ -18,9 +18,9 @@ Here we have a basic `header template` which we can use in other templates. It c
 
 **Example Generic Template site/template.html - Using URL Segments**
 ```html
-{embed="site/_header" 
-	title="{exp:surgeeo:title url_title='{segment_3}'}" 
-	keywords="{exp:surgeeo:keywords url_title='{segment_3}'}" 
+{embed="site/_header"
+	title="{exp:surgeeo:title url_title='{segment_3}'}"
+	keywords="{exp:surgeeo:keywords url_title='{segment_3}'}"
 	description="{exp:surgeeo:description url_title='{segment_3}'}"
 }
 <body>
@@ -36,17 +36,17 @@ Here we have a basic `header template` which we can use in other templates. It c
 	</div>
 </body>
 ```
-The first line of this template includes our header embed. We are then passing it the three embed variables (title, keywords, description). These will pass values so the {embed:title}, {embed:keywords} & {embed:description} variables work inside of `site.group/_header.html`. 
+The first line of this template includes our header embed. We are then passing it the three embed variables (title, keywords, description). These will pass values so the {embed:title}, {embed:keywords} & {embed:description} variables work inside of `site.group/_header.html`.
 
 This method uses the URL Segment to get the articles URL Title. You must define which segment the URL title will be in.
 
-**If you are using SurgeEO's awesome [Pages](/Surge-ee/Surge-E-O/wiki/SEO-for-Pages) functionality**
+**If you are using SurgeEO's awesome [Pages](/Surge-ee/SurgeEO/wiki/SEO-for-Pages) functionality**
 
 You might be using SurgeEO's Pages if you are listing multiple entries on a page, or don't have a URL Title available to you.
 ```html
-{embed="site/_header" 
-	title="{exp:surgeeo:page_title}" 
-	keywords="{exp:surgeeo:page_keywords}" 
+{embed="site/_header"
+	title="{exp:surgeeo:page_title}"
+	keywords="{exp:surgeeo:page_keywords}"
 	description="{exp:surgeeo:page_description}"
 }
 <body>
@@ -62,7 +62,7 @@ You might be using SurgeEO's Pages if you are listing multiple entries on a page
 	</div>
 </body>
 ```
-The header embed does not need to change in this instance. However, you'll need to changes the [add-on tags](/Surgeapps/Surge-E-O/wiki/Tag-Reference) you use.
+The header embed does not need to change in this instance. However, you'll need to changes the [add-on tags](/Surgeapps/SurgeEO/wiki/Tag-Reference) you use.
 
 Use Cases:
 
