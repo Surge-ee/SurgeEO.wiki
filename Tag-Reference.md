@@ -32,7 +32,7 @@ text will fallback to the title of the entry first, then to the default title te
 
 ###Keywords
 
-    {exp:seo:keywords 
+    {exp:surgeeo:keywords 
         [entry_id="{entry_id}"]
         [url_title="url segment"]
     }
@@ -45,7 +45,7 @@ Sample Output:
 
 ###Description
 
-    {exp:seo:description 
+    {exp:surgeeo:description 
         [entry_id="{entry_id}"]
         [url_title="url segment"]
     }
@@ -60,7 +60,7 @@ Sample Output:
 
 ###Title
 
-    {exp:seo:page_title 
+    {exp:surgeeo:page_title 
         [prepend="override prepend"] 
         [append="override append"] 
         [fallback="override fallback title text"]
@@ -77,7 +77,7 @@ If defined, fallback text will be used in the case that a title is not defined f
 
 ###Keywords
 
-    {exp:seo:page_keywords}
+    {exp:surgeeo:page_keywords}
 
 Sample Output:
 
@@ -87,7 +87,7 @@ Sample Output:
 
 ###Description
 
-    {exp:seo:page_description}
+    {exp:surgeeo:page_description}
 
 Sample Output:
 
@@ -98,7 +98,7 @@ Sample Output:
 ## Other Tags
 ###Canonical Links
 
-    {exp:seo:cononical url="{title_permlink='some/template'}"}
+    {exp:surgeeo:cononical url="{title_permlink='some/template'}"}
 
 Sample Output:
 
@@ -108,7 +108,7 @@ Sample Output:
 
 ###Robots
 
-    {exp:seo:robots}
+    {exp:surgeeo:robots}
 
 Sample Output:
 
