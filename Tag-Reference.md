@@ -13,7 +13,7 @@ There are available tags. Note that any parameters surrounded by square brackets
 
 ###Title
 
-    {exp:seo:title 
+    {exp:surgeeo:title 
         [entry_id="{entry_id}"] 
         [prepend="override prepend"] 
         [append="override append"] 
