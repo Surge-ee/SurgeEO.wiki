@@ -35,12 +35,14 @@ text will fallback to the title of the entry first, then to the default title te
     {exp:surgeeo:keywords 
         [entry_id="{entry_id}"]
         [url_title="url segment"]
+        [fallback="override fallback keywords text"]
     }
 
 Sample Output:
 
     these,are,my,keywords
 
+If defined, fallback text will be used in the case that keywords are not defined for a matched page. If no fallback is defined, the global default (set in the control panel) will be used instead.
 ***
 
 ###Description
@@ -48,11 +50,14 @@ Sample Output:
     {exp:surgeeo:description 
         [entry_id="{entry_id}"]
         [url_title="url segment"]
+        [fallback="override fallback description text"]
     }
 
 Sample Output:
 
     This is my short description that will show up in the SERPS
+
+If defined, fallback text will be used in the case that a description is not defined for a matched page. If no fallback is defined, the global default (set in the control panel) will be used instead.
 
 ***
 
@@ -71,7 +76,7 @@ Sample Output:
     An Article - MySite.com
 
 Note that use of prepend / append parameters will **override** the global append / prepend options.  
-If defined, fallback text will be used in the case that a title is not defined for a matched page.
+If defined, fallback text will be used in the case that a title is not defined for a matched page. If no fallback is defined, the global default (set in the control panel) will be used instead.
 
 ***
 
