@@ -113,7 +113,7 @@ If defined, fallback text will be used in the case that keywords are not defined
 ## Other Tags
 ###Canonical Links
 
-    {exp:surgeeo:cononical url="{title_permlink='some/template'}"}
+    {exp:surgeeo:canonical url="{title_permlink='some/template'}"}
 
 Sample Output:
 
