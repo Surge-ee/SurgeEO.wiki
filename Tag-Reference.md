@@ -4,8 +4,10 @@ There are available tags. Note that any parameters surrounded by square brackets
 1. Title
 2. Keywords
 3. Description
-4. Canonical
-5. Robots
+4. Author Information
+5. Google+ Profile
+6. Canonical
+7. Robots
 
 ***
 
@@ -107,6 +109,36 @@ Sample Output:
     This is my short description that will show up in the SERPS
 
 If defined, fallback text will be used in the case that keywords are not defined for a matched page. If no fallback is defined, the global default (set in the control panel) will be used instead.
+
+***
+
+###Author
+
+    {exp:surgeeo:author
+        [uri="override what uri is used to identify the page"]
+        [fallback="override fallback description text"]
+    }
+
+Sample Output:
+    
+    Author Name, authorname@example.com
+
+If defined, fallback text will be used in the case that author is not defined for a matched page. If no fallback is defined, the global default (set in the control panel) will be used instead.
+
+***
+
+###Google+ Profile
+
+    {exp:surgeeo:gplus
+        [uri="override what uri is used to identify the page"]
+        [fallback="override fallback description text"]
+    }
+
+Sample Output:
+    
+    https://plus.google.com/+ProfileName
+
+If defined, fallback text will be used in the case that gplus is not defined for a matched page. If no fallback is defined, the global default (set in the control panel) will be used instead.
 
 ***
 
