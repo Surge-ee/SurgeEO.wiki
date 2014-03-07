@@ -12,4 +12,5 @@ This add-on solves this sticky issue by allowing you to define **pages**. Here y
 * [SEO for Entries](/Surge-ee/SurgeEO/wiki/SEO-for-Entries)
 * [SEO for Pages](/Surge-ee/SurgeEO/wiki/SEO-for-Pages)
 * [FAQ](/Surge-ee/SurgeEO/wiki/FAQ)
+* [Importing CSV files](/Surge-ee/SurgeEO/wiki/Using-the-CSV-Importer)
 * [Usage Examples](/Surge-ee/SurgeEO/wiki/Usage-Examples)
