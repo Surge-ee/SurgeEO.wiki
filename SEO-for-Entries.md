@@ -2,7 +2,7 @@ SEO for entries (Using the SEO tab)
 
 ##Step 1: Add Data
 Adding SEO data to an entry is as simple as heading over to your Surgeeo Tab and entering in the relevant information.
-![Entry Img](https://raw.github.com/Surge-ee/SurgeEO/master/img/entry_filled.jpg)
+![Entry Img](https://raw.github.com/Surge-ee/SurgeEO/master/img/entry_1.5.1_filled.png)
 
 There, that was easy.
 
