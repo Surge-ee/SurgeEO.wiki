@@ -18,7 +18,7 @@ From here you can edit pages already entered or create new pages. The fields are
 * **Title, Keyword, Description:** Enter in your SEO data for that page as you would for an entry or page!
 
 This example shows data for your home page:
-![Pages Settings](https://raw.github.com/Surge-ee/SurgeEO/master/img/pages_open.jpg)
+![Pages Settings](https://raw.github.com/Surge-ee/SurgeEO/master/img/pages_1.5.1_open.png)
 
 ##Retrieving Data
 
