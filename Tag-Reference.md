@@ -20,14 +20,15 @@ There are available tags. Note that any parameters surrounded by square brackets
         [prepend="override prepend"] 
         [append="override append"] 
         [fallback="override fallback title text"]
-        [url_title="url segment"]
+        [uri="override what uri is used to identify the page"] (for pages)
+        [url_title="url segment"] (for entries)
     }
 
 Sample Output:
 
     An Article - MySite.com
 
-Note that use of prepend / append parameters will **override** the global append / prepend options.  If defined, fallback text will be used in the case that a title is not defined in the SurgeEO tab of the entry.  Otherwise, text will fallback to the title of the entry first, then to the default title text defined in SurgeEO's settings.
+Note that use of prepend / append parameters will **override** the global append / prepend options.  If defined, fallback text will be used in the case that a title is not defined in the SurgeEO tab of the entry or Pages section.  Otherwise, text will fallback to the title of the entry first, then to the default title text defined in SurgeEO's settings.
 
 ***
 
@@ -36,7 +37,8 @@ Note that use of prepend / append parameters will **override** the global append
     {exp:surgeeo:keywords 
         [entry_id="{entry_id}"]
         [url_title="url segment"]
-        [fallback="override fallback keywords text"]
+        [uri="override what uri is used to identify the page"] (for pages)
+        [fallback="override fallback keywords text"] (for entries)
     }
 
 Sample Output:
@@ -44,13 +46,15 @@ Sample Output:
     these,are,my,keywords
 
 If defined, fallback text will be used in the case that keywords are not defined for a matched page. If no fallback is defined, the global default (set in the control panel) will be used instead.
+
 ***
 
 ###Description
 
     {exp:surgeeo:description 
         [entry_id="{entry_id}"]
-        [url_title="url segment"]
+        [url_title="url segment"] (for entries)
+        [uri="override what uri is used to identify the page"] (for pages)
         [fallback="override fallback description text"]
     }
 
@@ -60,57 +64,7 @@ Sample Output:
 
 If defined, fallback text will be used in the case that a description is not defined for a matched page. If no fallback is defined, the global default (set in the control panel) will be used instead.
 
-***
-
-## Page Tags
-
-###Title
-
-    {exp:surgeeo:page_title 
-        [prepend="override prepend"] 
-        [append="override append"]
-        [uri="override what uri is used to identify the page"]
-        [fallback="override fallback title text"]
-    }
-
-Sample Output:
-
-    An Article - MySite.com
-
-Note that use of prepend / append parameters will **override** the global append / prepend options.  
-If defined, fallback text will be used in the case that a title is not defined for a matched page. If no fallback is defined, the global default (set in the control panel) will be used instead.
-
-***
-
-###Keywords
-
-    {exp:surgeeo:page_keywords
-        [uri="override what uri is used to identify the page"]
-        [fallback="override fallback keyword text"]
-    }
-
-Sample Output:
-
-    these,are,my,keywords
-
-If defined, fallback text will be used in the case that keywords are not defined for a matched page. If no fallback is defined, the global default (set in the control panel) will be used instead.
-
-***
-
-###Description
-
-    {exp:surgeeo:page_description
-        [uri="override what uri is used to identify the page"]
-        [fallback="override fallback description text"]
-    }
-
-Sample Output:
-
-    This is my short description that will show up in the SERPS
-
-If defined, fallback text will be used in the case that keywords are not defined for a matched page. If no fallback is defined, the global default (set in the control panel) will be used instead.
-
-***
+*** 
 
 ###Author
 
@@ -160,3 +114,7 @@ Sample Output:
 Sample Output:
 
     <meta name="robots" content="index,follow" />
+    
+## Page Tags
+
+The page-only onvocation of the above tags have been deprecated. If you are still using the page_* versions of the above, they will continue to work by transparently passing through to the unified tag.
