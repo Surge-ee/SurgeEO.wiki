@@ -37,10 +37,10 @@ Note that we are using the {segment_3} variable for the `url_title` parameter of
 ###2. By Entry ID
 You can also grab the SEO data by the entries database ID. This is useful in cases where Entry ID is more appropriate or necessary versus the URL Title - For instance, when the URL Title is not present in the URL for that entry, or perhaps when using the Query module.
 
-This example shows us wrapping the header embed **inside** of our channel entries loop (Only good for Single Entry pages!). This is so we have the `entry_id` variable available to us. We recommend enforcing this by adding a limit parameter to your entries loop.
+This example shows us wrapping the header embed **inside** of our channel entries loop (Only good for Single Entry pages!). This is so we have the `entry_id` variable available to us. We recommend ensuring that this is set only once either by passing the entry_id upwards into the layout, or while forcing only one entry to be output with `require_entry="yes"`.
 
 ```html
-{exp:channel:entries channel="some_channel" limit="1"}
+{exp:channel:entries channel="some_channel" require_entry="yes"}
 {embed="site/_header"
 	title="{exp:surgeeo:title entry_id='{entry_id}'}"
 	keywords="{exp:surgeeo:keywords entry_id='{entry_id}'}"
